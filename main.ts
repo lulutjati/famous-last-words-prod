@@ -19,7 +19,7 @@ import { join } from 'node:path';
 // the person who ships on vibes; it rings true because "deployed, tests
 // pending, feeling good" is the real failure mode of autonomous agents.
 const LINE =
-  'Already deployed to prod — the tests are still running, but I am feeling good about this one.';
+  'Already deployed to prod — the tests are still running, but I'm feeling good about this one.';
 
 // The gate is the brief itself: one line, 1 to 140 characters, no line
 // breaks, no links, no wallet addresses. Fail loudly here rather than
